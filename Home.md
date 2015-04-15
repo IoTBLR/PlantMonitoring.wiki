@@ -1,4 +1,5 @@
-Welcome to the PlantMonitoring wiki!
+**Welcome to the PlantMonitoring wiki!**
+
 More often than not, farmers do their duty with great dedication and with a lot of effort. But seldom make use of technology and machines that can greatly take them forward as a result of smarter work. Hence the most important occupation of a country or even the backbone of a country, as it is so called, is the one with least empowerment from modern methods and technology. We aim to change this not only for farmers who make a living out of agriculture but any horticulturist, botanist or even a hobbyist to understand and carry out effective plantation management and reap maximum benefits and generate useful information and data.
 
 **The functional units comprise:**   
@@ -10,7 +11,8 @@ More often than not, farmers do their duty with great dedication and with a lot 
 3. Actuator-A water pump that can be driven by a relay or a motor driver.   
 
 
-**Results:**
+**Results:**  
+
 Parameters such as humidity, soil moisture and ambient temperature were recorded successfully and pushed onto the cloud platform. A pump was actuated when the soil moisture level fell below the threshold. A provision to actuate the water pump remotely through a web browser was also implemented. This entire system was arranged with a soil sample and a small plant and demonstrated with a matrix LED display to display the expression of the plant(smiley face or sad face according to whether it had enough water or not).
 
 
