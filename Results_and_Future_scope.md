@@ -5,8 +5,8 @@ Parameters such as humidity, soil moisture and ambient temperature were recorded
 
 **The future scope of this project includes the following:-**
 
-1.PRECISION AGRICULTURE: Taking accurate measurements as to what part of the land has what parameters and actuating on that piece of land only. This way only that part of the land that needs irrigation or more fertilizers can be added to it in an adequate manner taking care not to overuse any resources such as water and fertilizers.
+1._PRECISION AGRICULTURE_: Taking accurate measurements as to what part of the land has what parameters and actuating on that piece of land only. This way only that part of the land that needs irrigation or more fertilizers can be added to it in an adequate manner taking care not to overuse any resources such as water and fertilizers.
 
-2.NPK VALUES: The Nitrogen, Phosphorous and Potassium values of the soil content are an extremely useful set of parameters to be measured and conveyed in a manner done by this project. The challenge is to design and develop analytical sensors or instruments to effectively measure these values.
+2._NPK VALUES_: The Nitrogen, Phosphorous and Potassium values of the soil content are an extremely useful set of parameters to be measured and conveyed in a manner done by this project. The challenge is to design and develop analytical sensors or instruments to effectively measure these values.
 
-3.USER FRIENDLY AND PROFESSIONAL UI/UX DESIGN: An appropriate web based user interface can be developed for the user to access through a web browser or a mobile phone application or on a central front panel system. All these provide an extremely easy way to interact with the data and actuators thereby allowing efficient implementation from the manual end.
+3._USER FRIENDLY AND PROFESSIONAL UI/UX DESIGN_: An appropriate web based user interface can be developed for the user to access through a web browser or a mobile phone application or on a central front panel system. All these provide an extremely easy way to interact with the data and actuators thereby allowing efficient implementation from the manual end.
